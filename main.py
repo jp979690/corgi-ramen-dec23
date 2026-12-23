@@ -106,3 +106,5 @@ for cx, cy in [(520, 250), (90, 250), (620, 780)]:     # broth droplets
 os.makedirs("/output", exist_ok=True)
 img.save("/output/entry.png")
 print("wrote /output/entry.png", img.size)  # 1024x1024, under the cap
+
+# Revision 2026-12-23: viewed the render; helmet, cup, chopsticks and Earth window all read at thumbnail size, so only the escaping noodles stay as the joke.
